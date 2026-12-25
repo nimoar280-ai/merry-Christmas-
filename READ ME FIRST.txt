@@ -1,0 +1,14 @@
+GLORIA'S CHRISTMAS WEBSITE — FIXED PACKAGE
+
+1. Extract/unzip the entire folder.
+2. Open the extracted folder named Gloria_Christmas_Website_Fixed.
+3. Open index.html in Chrome, Safari, or another modern browser.
+4. Keep the assets folder beside index.html. Do not move index.html out of its folder.
+
+The folder includes Gloria's photo, both original MP4 videos, and video preview images.
+The Christmas melody attempts to start when the page opens. Phones and browsers often block
+sound autoplay; if that happens, tap the music button or tap once anywhere on the page.
+
+IMPORTANT: Do not open index.html from inside the ZIP preview. Extract the ZIP first.
+For a shareable public link, upload the complete folder (index.html and assets folder together)
+to a static website host.
